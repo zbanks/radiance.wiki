@@ -14,3 +14,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * framebuffer glitch
 * VCR tracking error
 * cel shading
+* makes your video look like a pumpkin
