@@ -13,3 +13,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * assorted colorful rectilinear shapes
 * framebuffer glitch
 * VCR tracking error
+* cel shading
