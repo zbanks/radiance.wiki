@@ -7,3 +7,6 @@ I am creating this as a place to store ideas for NaShaWriMo
 * melt
 * shatter / crack
 * mandela (flower but better, maybe shrink + append every beat)
+* triangulate - like pixelate but with a triangular mesh
+* whatever effect this is http://cdn.wccftech.com/wp-content/uploads/2017/10/Cuphead-sales.jpg
+* droste - http://roy.red/droste-.html
