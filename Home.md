@@ -18,3 +18,7 @@ I am creating this as a place to store ideas for NaShaWriMo
 * anything in https://www.youtube.com/watch?v=vQt7lLtpUsQ
 * any of the things in https://www.youtube.com/watch?v=NfsbqFbCtC0
 * heckin'. Mario Kart. http://www.tapper-ware.net/blog/?p=39
+* screen greebles, text glitching from Logicoma: Engage https://www.youtube.com/watch?v=GjuridCR2Fo
+* datamosh-like, MPEG block loss effects
+* sphere rippling to the beat, via raymarching
+* improved CRT effect that adds a border (again, SDFs + a texture)
