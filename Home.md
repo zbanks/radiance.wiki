@@ -15,3 +15,6 @@ I am creating this as a place to store ideas for NaShaWriMo
 * VCR tracking error
 * cel shading
 * makes your video look like a pumpkin
+* anything in https://www.youtube.com/watch?v=vQt7lLtpUsQ
+* any of the things in https://www.youtube.com/watch?v=NfsbqFbCtC0
+* heckin'. Mario Kart. http://www.tapper-ware.net/blog/?p=39
