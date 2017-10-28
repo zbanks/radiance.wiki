@@ -22,3 +22,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * datamosh-like, MPEG block loss effects
 * sphere rippling to the beat, via raymarching
 * improved CRT effect that adds a border (again, SDFs + a texture)
+* game of life
