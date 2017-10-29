@@ -23,3 +23,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * sphere rippling to the beat, via raymarching
 * improved CRT effect that adds a border (again, SDFs + a texture)
 * game of life
+* any of the things in https://www.youtube.com/watch?v=sO3kZDOnelg
