@@ -27,3 +27,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * jet colorscheme
 * something something voxels something
 * the Animatrix
+* Bistro ( make it look like you're looking through a glass window at iInputs[1], reflecting the street scene in iInputs[0] )
