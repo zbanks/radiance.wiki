@@ -26,3 +26,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * any of the things in https://www.youtube.com/watch?v=sO3kZDOnelg
 * jet colorscheme
 * something something voxels something
+* the Animatrix
