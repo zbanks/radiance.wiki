@@ -30,3 +30,6 @@ I am creating this as a place to store ideas for NaShaWriMo
 * Bistro ( make it look like you're looking through a glass window at iInputs[1], reflecting the street scene in iInputs[0] )
 * glitch
 * glitchfader
+* 3d bouncing ball
+* 3d waveform
+* 3d spectrum
