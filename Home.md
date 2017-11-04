@@ -33,3 +33,4 @@ I am creating this as a place to store ideas for NaShaWriMo
 * 3d bouncing ball
 * 3d waveform
 * 3d spectrum
+* be more like pacman
