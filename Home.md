@@ -2,10 +2,10 @@ Welcome to the radiance wiki!
 
 I am creating this as a place to store ideas for NaShaWriMo
 
-* smoky - smoke that comes off of shapes in the scene (like a turbulent flow)
+* ✔ smoky - smoke that comes off of shapes in the scene (like a turbulent flow)
 * edgeb - edge on the beat
-* melt
-* shatter / crack
+* ✔ish melt
+* ✔ shatter / crack
 * mandela (flower but better, maybe shrink + append every beat)
 * triangulate - like pixelate but with a triangular mesh
 * whatever effect this is http://cdn.wccftech.com/wp-content/uploads/2017/10/Cuphead-sales.jpg
@@ -22,13 +22,13 @@ I am creating this as a place to store ideas for NaShaWriMo
 * datamosh-like, MPEG block loss effects
 * sphere rippling to the beat, via raymarching
 * improved CRT effect that adds a border (again, SDFs + a texture)
-* game of life
+* ✔ game of life
 * any of the things in https://www.youtube.com/watch?v=sO3kZDOnelg
-* jet colorscheme
+* ✔ jet colorscheme
 * something something voxels something
 * the Animatrix
 * Bistro ( make it look like you're looking through a glass window at iInputs[1], reflecting the street scene in iInputs[0] )
-* glitch
+* ✔ish glitch
 * glitchfader
 * 3d bouncing ball
 * 3d waveform
