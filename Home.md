@@ -10,11 +10,14 @@ I am creating this as a place to store ideas for NaShaWriMo
 * triangulate - like pixelate but with a triangular mesh
 * whatever effect this is http://cdn.wccftech.com/wp-content/uploads/2017/10/Cuphead-sales.jpg
 * ✔ droste - http://roy.red/droste-.html
-* assorted colorful rectilinear shapes
+* ✔ assorted colorful rectilinear shapes
 * framebuffer glitch
 * VCR tracking error
 * cel shading
 * makes your video look like a pumpkin
+    * makes your video look like a turkey
+    * makes your video look like a christmas tree
+    * makes your video look like 2018 glasses
 * anything in https://www.youtube.com/watch?v=vQt7lLtpUsQ
 * any of the things in https://www.youtube.com/watch?v=NfsbqFbCtC0
 * heckin'. Mario Kart. http://www.tapper-ware.net/blog/?p=39
